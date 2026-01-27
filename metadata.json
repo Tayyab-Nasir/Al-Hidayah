@@ -1,0 +1,9 @@
+{
+  "name": "Al Hidayah - AI Qur’anic Tafsīr Assistant (2)",
+  "description": "An AI-powered Qur’anic Tafsīr and Islamic Knowledge Assistant providing authentic scholarly insights from classical sources.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation",
+    "camera"
+  ]
+}
